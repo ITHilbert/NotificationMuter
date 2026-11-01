@@ -44,4 +44,4 @@ Die Regeln werden im Spielstand gespeichert. Kann jederzeit zu einem Spielstand 
 Like the mod? A voluntary donation is welcome: https://paypal.me/JoergHilbert
 Gefällt dir die Mod? Über eine freiwillige Spende freue ich mich: https://paypal.me/JoergHilbert
 
-License: MIT · Source: (GitHub link)
+License: MIT · Source: https://github.com/ITHilbert/NotificationMuter
