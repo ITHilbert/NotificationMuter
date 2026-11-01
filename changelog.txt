@@ -1,0 +1,7 @@
+1.0.0 (2026-11-01)
+- First release.
+- Mute game notifications for one building, all buildings of a type, or everywhere.
+- Muted notifications are removed before they show up: no toast, no sound.
+- Alerts you set up yourself (storage full/empty, train idle) are never muted.
+- Rules are stored in the save and can be undone in the "Muted" tab.
+- English and German.

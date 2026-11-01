@@ -1,0 +1,19 @@
+{
+	"id": "NotificationMuter",
+	"version": "1.0.0",
+	"display_name": "Notification Muter",
+	"description_short": "Mute annoying game notifications for one building, one building type or everywhere.",
+	"description_long": "<b>Notification Muter</b>\n\nSome buildings keep sending the same warning over and over (for example a farm that could not store its whole harvest). This mod lets you silence them.\n\n- Open it from the toolbar or with <b>Shift+F9</b>.\n- The list shows the notifications that appeared recently, with their building.\n- Mute a notification for <b>this building</b>, for <b>all buildings of this type</b> or <b>everywhere</b>.\n- Muted notifications are removed before they show up: no toast, no sound.\n- Alerts you configured yourself (storage full/empty, train idle) are never muted.\n- Unmute any rule at any time in the <i>Muted</i> tab.\n\nThe rules are stored in the save. Can be added to or removed from a save at any time.\n\nFree mod. Voluntary donations: paypal.me/JoergHilbert",
+	"authors": [
+		"Jörg Hilbert"
+	],
+	"min_game_version": "0.8.7",
+	"max_verified_game_version": "0.8.7",
+	"primary_dlls": [
+		"NotificationMuter.dll"
+	],
+	"non_locking_dll_load": true,
+	"can_add_to_saved_game": true,
+	"can_remove_from_saved_game": true,
+	"primary_mod_class_name": "NotificationMuter.NotificationMuterMod"
+}
