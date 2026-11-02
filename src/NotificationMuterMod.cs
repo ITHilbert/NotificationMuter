@@ -5,6 +5,8 @@ using Mafi.Core.Game;
 using Mafi.Core.GameLoop;
 using Mafi.Core.Mods;
 using Mafi.Core.Prototypes;
+using Mafi.Unity.InputControl;
+using UnityEngine;
 
 namespace NotificationMuter;
 
@@ -17,6 +19,9 @@ public sealed class NotificationMuterMod : IMod, IDisposable
 	public Option<IConfig> ModConfig => Option<IConfig>.None;
 
 	public ModJsonConfig JsonConfig { get; }
+
+	/// <summary>Opens the window. Since game 0.8.8 mods register their own key bindings.</summary>
+	internal static KbHandle ToggleShortcut { get; private set; }
 
 	public NotificationMuterMod(ModManifest manifest)
 	{
@@ -41,6 +46,10 @@ public sealed class NotificationMuterMod : IMod, IDisposable
 	public void Initialize(DependencyResolver resolver, bool gameWasLoaded)
 	{
 		Tr.Init();
+		ToggleShortcut = KbHandleBuilder.Start("NotificationMuter.ToggleWindow", Tr.WindowTitle.Value)
+			.SetPrimary(KbModifiers.Shift, KeyCode.F9)
+			.Build();
+		resolver.Resolve<IShortcutsRegistry>().Add(this, ToggleShortcut);
 		// Subscribe before the simulation starts, so no notification slips through.
 		resolver.Resolve<NotificationFilter>();
 		resolver.Resolve<IGameLoopEvents>().RegisterRendererInitState(this, delegate

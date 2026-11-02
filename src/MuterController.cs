@@ -34,8 +34,7 @@ public sealed class MuterController : IToolbarItemController, IUnityInputControl
 	{
 		m_window = window;
 		m_context = context;
-		toolbar.AddMainMenuButton(Tr.WindowTitle, this, ICON, 1460f,
-			(ShortcutsManager _) => KeyBindings.FromPrimaryKeys(KbCategory.Windows, ShortcutMode.Game, KeyCode.LeftShift, KeyCode.F9));
+		toolbar.AddMainMenuButton(Tr.WindowTitle, this, ICON, 1460f, NotificationMuterMod.ToggleShortcut);
 		m_window.OnCloseStart += onWindowClose;
 		VisibilityChanged?.Invoke(this);
 	}
