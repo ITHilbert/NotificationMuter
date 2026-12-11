@@ -1,3 +1,6 @@
+1.0.2 (2026-12-11)
+- Verified for game version 0.8.8d. No code changes.
+
 1.0.1 (2026-11-02)
 - Updated for game version 0.8.8 (new key-binding system; no longer runs on 0.8.7).
 - The hotkey now appears in the game's key-binding settings and can be changed there.
